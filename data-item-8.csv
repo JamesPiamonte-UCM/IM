@@ -1,0 +1,9 @@
+﻿#,Data Item,Source,Current Storage Method,Used By (Role),Decision Supported,Potential Risk if Lost/Inaccurate
+1,Daily sales per dish,Cash register,Logbook,Canteen Manager,Menu prep,"Spoilage, lost money"
+2,Inventory levels,Stockroom,Paper notes,Staff,Reorder decisions,Shortages
+3,Student foot traffic,Observation,Mental notes,Owner,Staffing,Under/overstaffing
+4,Payment receipts,Cashier,Paper slips,Accounting,Financial tracking,Lost revenue
+5,Food spoilage records,Kitchen staff,Excel,Manager,Menu planning,"Waste, cost increase"
+6,Stall profitability,Sales reports,Spreadsheet,Owner,Stall closure/opening,Wrong business decisions
+7,Supplier deliveries,Delivery logs,Paper,Staff,Stock availability,Missed supplies
+8,Peak hour sales,POS system,Excel,Manager,Staffing & prep,"Long queues, poor service"
